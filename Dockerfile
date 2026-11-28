@@ -1,4 +1,4 @@
-FROM --platform=linux/amd64 ghcr.io/pwndbg/pwndbg:debian12
+FROM ghcr.io/pwndbg/pwndbg:debian12
 
 # Install system, debugging, and inspection tools
 RUN apt-get update && apt-get install -y \
